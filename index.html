@@ -206,18 +206,18 @@ input.name {
       name: "Das Sukun",
       arName: "\u0627\u0644\u0633\u0643\u0648\u0646",
       learn: "<p>Das <b>Sukun</b> ist ein kleiner Kreis \u00fcber dem Buchstaben.</p>"
-           + "<div class=\"demo\"><div class=\"signframe\"><span class=\"signmark\">\u0652</span></div><div class=\"cap\">Sukun = kein Vokal</div></div>"
+           + "<div class=\"demo\"><div class=\"ar\">\u0628\u0652</div><div class=\"cap\">b \u00b7 ohne Vokal</div></div>"
            + "<p>Mit Sukun steht der Buchstabe <b>still</b>: kein a, kein u, kein i.</p>"
-           + "<p>Beispiel: <b>\u0628\u0652</b> = b. Nur der Buchstabe, ohne Vokal.</p>",
+           + "<p>Du sprichst nur den Buchstaben: <b>\u0628\u0652</b> = b.</p>",
       questions: [
         { q: "Was bedeutet das Sukun?",
           hint: "Es kommt kein Vokal dazu.",
           options: ["Der Buchstabe hat keinen Vokal", "Der Buchstabe hat ein a"], correct: 0,
           why: "Sukun = kein Vokal. Der Buchstabe steht still." },
-        { q: "Welches Zeichen ist das?", sign: "\u0652",
-          hint: "Ein kleiner Kreis.",
-          options: ["das Sukun", "die Fatha"], correct: 0,
-          why: "Das ist das Sukun. Es bedeutet: kein Vokal." }
+        { q: "Wie klingt \u0628\u0652 ?",
+          hint: "Kein Vokal dahinter.",
+          options: ["b, ohne Vokal", "ba"], correct: 0,
+          why: "\u0628\u0652 = b. Nur der Buchstabe, ohne Vokal." }
       ]
     },
     {
@@ -242,21 +242,21 @@ input.name {
     {
       name: "Tanwin \u00fcben",
       arName: "\u062a\u062f\u0631\u064a\u0628",
-      learn: "<p>Schau auf das Zeichen am Ende:</p>"
-           + "<p><b>\u064b</b> = <b>-an</b> \u00b7 <b>\u064c</b> = <b>-un</b> \u00b7 <b>\u064d</b> = <b>-in</b></p>"
-           + "<div class=\"demo\"><div class=\"ar\">\u0628\u064d</div><div class=\"cap\">bin</div></div>",
+      learn: "<p>Achte auf das Zeichen am Ende des Wortes.</p>"
+           + "<div class=\"demo\"><div class=\"ar\">\u0628\u064d</div><div class=\"cap\">bin</div></div>"
+           + "<p>Fatha + n = <b>ban</b> \u00b7 Damma + n = <b>bun</b> \u00b7 Kasra + n = <b>bin</b></p>",
       questions: [
         { q: "Wie klingt \u0628\u064d ?",
           hint: "Kasra = i.",
           options: ["bin", "ban"], correct: 0,
           why: "Kasra + n = bin." },
-        { q: "Welcher Tanwin ist das?", sign: "\u064c",
-          hint: "Damma kennst du: u.",
-          options: ["der Tanwin mit Damma (-un)", "der Tanwin mit Fatha (-an)"], correct: 0,
-          why: "Damma + n = -un." },
-        { q: "Welches Wort hat den Tanwin mit Fatha (-an)?", arOpts: true,
-          hint: "Fatha = a.",
-          options: ["ban \u0628\u064b\u0627", "bun \u0628\u064c", "bin \u0628\u064d"], correct: 0,
+        { q: "Welches Wort klingt bun?",
+          hint: "Damma = u.",
+          options: ["\u0628\u064c", "\u0628\u064b\u0627", "\u0628\u064d"], correct: 0,
+          why: "Damma + n = bun: \u0628\u064c" },
+        { q: "Wie schreibt man ban?", arOpts: true,
+          hint: "Fatha + n.",
+          options: ["ban \u0628\u064b\u0627", "bin \u0628\u064d"], correct: 0,
           why: "Fatha + n = ban. So geschrieben: \u0628\u064b\u0627" }
       ]
     }
@@ -569,4 +569,3 @@ input.name {
 </script>
 </body>
 </html>
-
